@@ -13,7 +13,7 @@ async function main() {
   const user = await prisma.user.upsert({
     where: { username: DEMO_USERNAME },
     update: { passwordHash },
-    create: { username: DEMO_USERNAME, passwordHash, name: 'Radiance Test' },
+    create: { username: DEMO_USERNAME, passwordHash, name: 'Radience Test' },
   })
   console.log('Seeded demo user:', { id: user.id, username: user.username })
 }

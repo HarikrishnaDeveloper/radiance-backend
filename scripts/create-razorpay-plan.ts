@@ -25,7 +25,7 @@ async function main() {
       period: "monthly",
       interval: 1,
       item: {
-        name: "Radiance Premium (Monthly)",
+        name: "Radience Premium (Monthly)",
         amount: 3000, // paise = ₹30
         currency: "INR",
         description: "Unlimited access to all stages",
